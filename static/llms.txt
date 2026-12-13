@@ -1,0 +1,23 @@
+# Dhananjayan Sudhakar
+
+> Software engineer at Zscaler working on browser, endpoint and AI security. Computer science graduate of IIT Tirupati. Personal site: https://dhananjayan.com. Contact: dev@dhananjayan.com.
+
+## Work, in order
+
+- **IIT Tirupati (2021–2025):** B.Tech, Computer Science & Engineering. Projects: DSSV-Agent (Java multi-agent system for personalised coding assignments, Microsoft AI Agent Hackathon), a Mini MCP Ecosystem (Model Context Protocol host, client, server and HTTP transport from scratch in Python), Harmonize (toxicity detection and positive rephrasing for developer communities), and a Swift interpreter in Python.
+- **CEWiT, IIT Madras Research Park (May–Jul 2024):** C++ developer intern on the 5G Core team. Moved the RAN emulator's downlink data path onto DPDK: 800 Mbps to 10.5 Gbps.
+- **SquareX (Mohali, Jan 2025 – Feb 2026):** One of about a dozen engineers. Backend first, plus the browser, an Omaha-based updater and quick exploratory builds. Python, Go and Rust on GCP and AWS.
+- **Zscaler (Mohali, Feb 2026 – present):** SquareX was acquired by Zscaler and its browser became the Zero Trust Browser, a Chromium-based enterprise browser. Led the enterprise browser team for two weeks: 78 story points, against 35 the sprint before and 13 after. Lost an architecture argument about the updater, built it the director's way, and kept the alternative one switch away.
+- **Endpoint AI Security (Zscaler):** Now securing AI on the endpoint: the AI apps, agents and coding tools running on every device. Promoted to Senior SDE in October 2026.
+
+## Links
+
+- [Work: the full story](https://dhananjayan.com/work)
+- [LinkedIn](https://www.linkedin.com/in/dhananjayan-sudhakar)
+- [GitHub](https://github.com/CS21B043)
+- [PyPI: pip install dhananjayan](https://pypi.org/project/dhananjayan/)
+- [npm: npm install dhananjayan](https://www.npmjs.com/package/dhananjayan)
+- [Medium](https://dhananjayansudhakar.medium.com)
+- [Kaggle](https://www.kaggle.com/sdhananjayan)
+- [X](https://x.com/cs21b043)
+- [YouTube: the ride, as a video](https://youtube.com/shorts/xvAZ3ByYcrY)

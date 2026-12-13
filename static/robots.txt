@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome to read, cite and learn from this site.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+User-agent: *
+Allow: /
+
+Sitemap: https://dhananjayan.com/sitemap.xml

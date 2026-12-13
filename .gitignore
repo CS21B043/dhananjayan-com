@@ -1,0 +1,8 @@
+node_modules/
+build/
+.svelte-kit/
+.wrangler/
+.DS_Store
+# local only: package content source + sync script (copies live in the pip and npm repos)
+content/
+scripts/
