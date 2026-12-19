@@ -2,7 +2,7 @@
 title: "I benchmarked Anthropic's new verified language against C, Rust and Java, for $0"
 date: 2026-12-19
 summary: "Rattle proves your program memory-safe before it runs. Safe Rattle matched Rust within 1–6% on optimized matrix multiplication, and its overflow checks cost up to 11× on one loop. The machine code shows why."
-medium: ""
+medium: "https://dhananjayansudhakar.medium.com/i-benchmarked-anthropics-new-verified-language-against-c-rust-and-java-for-0-93c820c56191"
 ---
 
 On December 17, Anthropic released **Rattle**, a Rust-like systems language built around proofs. Its README promises "end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor". Memory safety comes by default, and contracts let you prove that a function does what its specification says.
