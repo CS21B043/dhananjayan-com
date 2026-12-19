@@ -13,6 +13,7 @@
 ## Links
 
 - [Work: the full story](https://dhananjayan.com/work)
+- [Blog: notes on AI, security and systems](https://dhananjayan.com/blog)
 - [LinkedIn](https://www.linkedin.com/in/dhananjayan-sudhakar)
 - [GitHub](https://github.com/CS21B043)
 - [PyPI: pip install dhananjayan](https://pypi.org/project/dhananjayan/)

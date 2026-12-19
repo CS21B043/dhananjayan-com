@@ -259,7 +259,7 @@
 		<section class="fallback">
 			<h1>Dhananjayan Sudhakar</h1>
 			<p>Software engineer at Zscaler: browser, endpoint and AI security.</p>
-			<p><a href="/work">Work</a> · <a href="/life">Life</a></p>
+			<p><a href="/work">Work</a> · <a href="/life">Life</a> · <a href="/blog">Blog</a></p>
 		</section>
 	</noscript>
 </main>

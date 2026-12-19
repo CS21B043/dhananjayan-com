@@ -233,6 +233,7 @@
 				<a href="mailto:dev@dhananjayan.com" class="mail">dev@dhananjayan.com</a>
 				<a href="https://www.linkedin.com/in/dhananjayan-sudhakar" target="_blank" rel="noopener">LinkedIn</a>
 				<a href="https://github.com/CS21B043" target="_blank" rel="noopener">GitHub</a>
+				<a href="/blog">Blog</a>
 				<a href="/?coin=life" class="home">Turn the coin over →</a>
 			</div>
 		{/if}
