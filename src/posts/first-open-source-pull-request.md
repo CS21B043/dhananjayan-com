@@ -2,6 +2,7 @@
 title: "My first open-source contribution, step by step: how I got a pull request merged in a project I'd never touched"
 date: 2026-12-22
 summary: "A real walkthrough for anyone who wants to start contributing to open source: picking the change, learning how a project says yes and no, running the project for real, and writing a pull request a maintainer can merge. My first one was merged the next day."
+medium: "https://dhananjayansudhakar.medium.com/my-first-open-source-contribution-step-by-step-how-i-got-a-pull-request-merged-in-a-project-id-3fed67e7b8fc"
 ---
 
 "Start contributing to open source" is common advice. What to actually do on day one is less clear. This is the exact path I took for my first contribution: a new on-device speech model for [OpenWhispr](https://github.com/OpenWhispr/openwhispr)'s iPhone app. A maintainer merged it the day after I opened it.
